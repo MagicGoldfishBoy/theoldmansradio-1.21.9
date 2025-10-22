@@ -1,0 +1,13 @@
+{
+  "itemGroup.theoldmansradio": "Example Mod Tab",
+  "block.theoldmansradio.example_block": "Example Block",
+  "item.theoldmansradio.example_item": "Example Item",
+
+  "theoldmansradio.configuration.title": "The Old Man's Radio Configs",
+  "theoldmansradio.configuration.section.theoldmansradio.common.toml": "The Old Man's Radio Configs",
+  "theoldmansradio.configuration.section.theoldmansradio.common.toml.title": "The Old Man's Radio Configs",
+  "theoldmansradio.configuration.items": "Item List",
+  "theoldmansradio.configuration.logDirtBlock": "Log Dirt Block",
+  "theoldmansradio.configuration.magicNumberIntroduction": "Magic Number Text",
+  "theoldmansradio.configuration.magicNumber": "Magic Number"
+}
